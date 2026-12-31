@@ -4,7 +4,7 @@ import pandas as pd
 import plotly.express as px
 import streamlit as st
 
-st.set_page_config(page_title="Netflix Shows Dashboard", page_icon="🎬", layout="wide")
+st.set_page_config(page_title="Netflix Shows Dashboard", page_icon="", layout="wide")
 px.defaults.color_discrete_sequence = ["#E50914"]
 
 # ---------- Visual style ----------
@@ -36,7 +36,7 @@ h3 {color: #4c1d95 !important; border-left: 6px solid #e50914; padding-left: 12p
 button[data-baseweb="tab"] p, button[role="tab"] p {font-size: 1.05rem; font-weight: 700;}
 [data-testid="stSidebar"] [data-testid="stSlider"] div {color: #ffffff;}
 </style>
-<div class="hero"><h1>🎬 Netflix Shows Dashboard</h1>
+<div class="hero"><h1> Netflix Shows Dashboard</h1>
 <p>Explore titles, ratings and viewership. The source data is never modified.</p></div>
 """, unsafe_allow_html=True)
 
@@ -97,10 +97,10 @@ def card(where, label, value, start, end):
     where.markdown(f'<div class="card" style="background:linear-gradient(135deg,{start},{end})">'
                    f'<span>{label}</span><b>{value}</b></div>', unsafe_allow_html=True)
 
-card(c1, "🎞️ Titles", len(view), "#b20710", "#e11d48")
-card(c2, "⭐ Average IMDb", average("imdb_rating"), "#6d28d9", "#9333ea")
-card(c3, "📺 Average TRP", average("trp_rating"), "#0e7490", "#0369a1")
-card(c4, "👥 Total viewers (M)", f"{view['estimated_viewers_millions'].sum():,.1f}", "#c2410c", "#b45309")
+card(c1, " Titles", len(view), "#b20710", "#e11d48")
+card(c2, " Average IMDb", average("imdb_rating"), "#6d28d9", "#9333ea")
+card(c3, " Average TRP", average("trp_rating"), "#0e7490", "#0369a1")
+card(c4, " Total viewers (M)", f"{view['estimated_viewers_millions'].sum():,.1f}", "#c2410c", "#b45309")
 
 # ---------- Tabs ----------
 overview, ratings, top, data = st.tabs(["Overview", "Ratings", "Top 10", "Data"])
