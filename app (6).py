@@ -4,10 +4,10 @@ import pandas as pd
 import plotly.express as px
 import streamlit as st
 
-st.set_page_config(page_title="Netflix Shows Dashboard", page_icon="🎬", layout="wide")
+st.set_page_config(page_title="Netflix Shows Dashboard", page_icon="", layout="wide")
 px.defaults.color_discrete_sequence = ["#E50914"]
 
-st.title("🎬 Netflix Shows Dashboard")
+st.title(" Netflix Shows Dashboard")
 st.caption("Explore titles, ratings and viewership. The source data is never modified.")
 
 # ---------- Load data ----------
